@@ -3,7 +3,7 @@
 
 package:
   name: r-roptim
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3dc9d3a7066ec6c263daf5d92488e46b2b0e62671c94a66d54059957d79bba35
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
